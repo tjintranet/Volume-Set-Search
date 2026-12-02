@@ -1603,6 +1603,27 @@
     "volume_titles": "The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam"
   },
   {
+    "set_isbn": "9780521558891",
+    "set_isbn_title": "The Correspondence of Alfred Marshall Economist 3 Vols Set",
+    "volume_count": 3,
+    "associated_volumes": "9780521558860, 9780521558877, 9780521558884",
+    "volume_titles": "The Correspondence of Alfred Marshall Economist | The Correspondence of Alfred Marshall Economist | The Correspondence of Alfred Marshall Economist"
+  },
+  {
+    "set_isbn": "9780521577427",
+    "set_isbn_title": "Intro to Gauge Theories and Modern Particle 2 Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521468404, 9780521499514",
+    "volume_titles": "An Introduction to Gauge Theories & Modern Particle Physic | An Introduction to Gauge Theories & Modern Particle Physic"
+  },
+  {
+    "set_isbn": "9780521588645",
+    "set_isbn_title": "History of Seventeenth-Century Philosophy 2Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521307635, 9780521572330",
+    "volume_titles": "The Cambridge History of Seventeenth-Century Philosophy | The Cambridge History of Seventeenth-century Philosophy"
+  },
+  {
     "set_isbn": "9780521608428",
     "set_isbn_title": "The Texts of Early Greek Philosophy 2 Vol Set",
     "volume_count": 2,
@@ -1610,11 +1631,25 @@
     "volume_titles": "The Texts of Early Greek Philosophy | The Texts of Early Greek Philosophy"
   },
   {
+    "set_isbn": "9780521627634",
+    "set_isbn_title": "All You Wanted to Know About Mathematics 2 Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521436007, 9780521436014",
+    "volume_titles": "All You Wanted to Know about Mathematics but Were Afraid t | All You Wanted to Know about Mathematics but Were Afraid t"
+  },
+  {
     "set_isbn": "9780521633130",
     "set_isbn_title": "The Cambridge History of Egypt 2 Vol Set",
     "volume_count": 2,
     "associated_volumes": "9780521471374, 9780521472111",
     "volume_titles": "Cambridge History of Egypt v1 | Cambridge History of Egypt vol 2"
+  },
+  {
+    "set_isbn": "9780521652056",
+    "set_isbn_title": "History of the Native Peoples of the Americas 2 Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521351652, 9780521652049",
+    "volume_titles": "The Cambridge History of the Native Peoples of the America | The Cambridge History of the Native Peoples of the America"
   },
   {
     "set_isbn": "9780521670562",
@@ -1659,6 +1694,27 @@
     "volume_titles": "Malthus Essay Prin Population v2 | Malthus: Essay Prin Population v1"
   },
   {
+    "set_isbn": "9780521736886",
+    "set_isbn_title": "Plays Renaissance Restor Artist Set 11 Vol Set",
+    "volume_count": 11,
+    "associated_volumes": "9780521271035, 9780521288798, 9780521289320, 9780521292351, 9780521292368, 9780521292436, 9780521292474, 9780521292481, 9780521295451, 9780521298803, 9780521318426",
+    "volume_titles": "Selected Plays of John Webster | The Plays of George Etherege | The Comedies of William Congreve | The Plays of Cyril Tourneur | The Selected Plays of Middleton | Selected Plays of Philip Massinger | The Selected Plays of John Marston | The Selected Plays of Ben Jonson | The Selected Plays of John Ford | The Plays of William Wycherley | The Selected Plays of Ben Jonson"
+  },
+  {
+    "set_isbn": "9780521743280",
+    "set_isbn_title": "William Wake 2 vol set",
+    "volume_count": 2,
+    "associated_volumes": "9780521743228, 9780521743273",
+    "volume_titles": "William Wake v1 | William Wake v2"
+  },
+  {
+    "set_isbn": "9780521747127",
+    "set_isbn_title": "Theatre in Europe PB 8 Vol Set",
+    "volume_count": 8,
+    "associated_volumes": "9780521100793, 9780521100816, 9780521100823, 9780521100830, 9780521100847, 9780521100854, 9780521100861, 9780521100878",
+    "volume_titles": "Naturalism & Symbolism in European Theatre 1850–1918 | Restoration & Georgian England 1660-1788 | English Professional Theatre 1530–1660 | German & Dutch Theatre 1600–1848 | The Medieval European Stage 500–1550 | Romantic & Revolutionary Theatre 1789–1860 | National Theatre in Northern & Eastern Europe 1746–1900 | French Theatre in the Neo-classical Era 1550–1789"
+  },
+  {
     "set_isbn": "9780521757720",
     "set_isbn_title": "British Islands Vegetation 2 Vol Set",
     "volume_count": 2,
@@ -1671,6 +1727,13 @@
     "volume_count": 2,
     "associated_volumes": "9780521757812, 9780521757836",
     "volume_titles": "Oldenbarnevelt part 1 | Oldenbarnevelt part 2"
+  },
+  {
+    "set_isbn": "9780521757911",
+    "set_isbn_title": "Q. D. Leavis: Coll Essays 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9780521276771, 9780521318259, 9780521318266",
+    "volume_titles": "Collected Essays v1 | Leavis: Collected Essays v2 | Q. D. Leavis: Collected Essays"
   },
   {
     "set_isbn": "9780521761673",
@@ -4191,6 +4254,13 @@
     "volume_count": 2,
     "associated_volumes": "9781041273950, 9781041273974",
     "volume_titles": "3ds Max Basics for Modeling Video Game Assets Volume 1 | 3ds Max Basics for Modeling Video Game Assets Volume 2"
+  },
+  {
+    "set_isbn": "9781041550310",
+    "set_isbn_title": "US-Japan Human Rights Diplomacy Post 1945 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781041550280, 9781041550303",
+    "volume_titles": "US-Japan Human Rights Diplomacy Post 1945 | US-Japan Human Rights Diplomacy Post 1945"
   },
   {
     "set_isbn": "9781107000926",
