@@ -1603,6 +1603,13 @@
     "volume_titles": "The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam | The New Cambridge History of Islam"
   },
   {
+    "set_isbn": "9780521520744",
+    "set_isbn_title": "Boris Pasternak 2 Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521520720, 9780521520737",
+    "volume_titles": "Boris Pasternak | Boris Pasternak"
+  },
+  {
     "set_isbn": "9780521558891",
     "set_isbn_title": "The Correspondence of Alfred Marshall Economist 3 Vols Set",
     "volume_count": 3,
@@ -1622,6 +1629,13 @@
     "volume_count": 2,
     "associated_volumes": "9780521307635, 9780521572330",
     "volume_titles": "The Cambridge History of Seventeenth-Century Philosophy | The Cambridge History of Seventeenth-century Philosophy"
+  },
+  {
+    "set_isbn": "9780521594349",
+    "set_isbn_title": "The Cambridge History of African and Caribbean 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521832755, 9780521832762",
+    "volume_titles": "The Cambridge History of African & Caribbean Literature Vo | The Cambridge History of African & Caribbean Literature Vo"
   },
   {
     "set_isbn": "9780521608428",
@@ -1701,11 +1715,25 @@
     "volume_titles": "Selected Plays of John Webster | The Plays of George Etherege | The Comedies of William Congreve | The Plays of Cyril Tourneur | The Selected Plays of Middleton | Selected Plays of Philip Massinger | The Selected Plays of John Marston | The Selected Plays of Ben Jonson | The Selected Plays of John Ford | The Plays of William Wycherley | The Selected Plays of Ben Jonson"
   },
   {
+    "set_isbn": "9780521736893",
+    "set_isbn_title": "Essays Honor Kenneth J. Arrow 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9780521063791, 9780521063821, 9780521063869",
+    "volume_titles": "Essays in Honor of Kenneth J. Arrow | Essays in Honor of Kenneth J. Arrow | Essays in Honor of Kenneth J. Arrow"
+  },
+  {
     "set_isbn": "9780521743280",
     "set_isbn_title": "William Wake 2 vol set",
     "volume_count": 2,
     "associated_volumes": "9780521743228, 9780521743273",
     "volume_titles": "William Wake v1 | William Wake v2"
+  },
+  {
+    "set_isbn": "9780521744508",
+    "set_isbn_title": "Hist Modern Planetary Physic PB Set",
+    "volume_count": 3,
+    "associated_volumes": "9780521093217, 9780521101448, 9780521101462",
+    "volume_titles": "Hist Mod Plantetary Physics v1 | Hist Mod Planetary Physics v3 Box | Hist of Modern Planetary Physics v2"
   },
   {
     "set_isbn": "9780521747127",
@@ -1783,6 +1811,13 @@
     "volume_count": 3,
     "associated_volumes": "9780521650403, 9780521650687, 9780521651325",
     "volume_titles": "The Cambridge History of British Theatre | The Cambridge History of British Theatre | The Cambridge History of British Theatre"
+  },
+  {
+    "set_isbn": "9780521829304",
+    "set_isbn_title": "Multidimensional Real Anl 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521551144, 9780521829250",
+    "volume_titles": "Multidimensional Real Analysis v1 | Multidimensional Real Analysis v2"
   },
   {
     "set_isbn": "9780521833066",
@@ -1867,6 +1902,13 @@
     "volume_count": 3,
     "associated_volumes": "9780521589253, 9780521589260, 9780521890601",
     "volume_titles": "Visions of Politics v2 | Visions of Politics v1 | Visions of Politics v3"
+  },
+  {
+    "set_isbn": "9780521897273",
+    "set_isbn_title": "The Heads of Religious Houses 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9780521802710, 9780521804523, 9780521865081",
+    "volume_titles": "The Heads of Religious Houses | The Heads of Religious Houses | The Heads of Religious Houses"
   },
   {
     "set_isbn": "9780521897617",
@@ -3651,7 +3693,7 @@
     "set_isbn_title": "Electronic Design Automation 2 Volume Set",
     "volume_count": 2,
     "associated_volumes": "9781032935706, 9781041002130",
-    "volume_titles": "Electronic Design Automation for IC Implementation Circui | Electronic Design Automation Volume 1"
+    "volume_titles": "Electronic Design Automation Volume 2 | Electronic Design Automation Volume 1"
   },
   {
     "set_isbn": "9781032944210",
@@ -4613,11 +4655,25 @@
     "volume_titles": "The Cambridge History of Libraries in Britain & Ireland | The Cambridge History of Libraries in Britain & Ireland | The Cambridge History of Libraries in Britain & Ireland"
   },
   {
+    "set_isbn": "9781108000291",
+    "set_isbn_title": "Annals of Cambridge 5 Vols Set",
+    "volume_count": 5,
+    "associated_volumes": "9781108000307, 9781108000314, 9781108000321, 9781108000338, 9781108000345",
+    "volume_titles": "Annals of Cambridge | Annals of Cambridge | Annals of Cambridge | Annals of Cambridge | Annals of Cambridge"
+  },
+  {
     "set_isbn": "9781108004015",
     "set_isbn_title": "Journal 2 Vols Set",
     "volume_count": 2,
     "associated_volumes": "9781108003919, 9781108003926",
     "volume_titles": "Journal | Journal"
+  },
+  {
+    "set_isbn": "9781108009782",
+    "set_isbn_title": "A History of Greece",
+    "volume_count": 12,
+    "associated_volumes": "9781108009508, 9781108009515, 9781108009522, 9781108009539, 9781108009546, 9781108009553, 9781108009560, 9781108009577, 9781108009584, 9781108009591, 9781108009607, 9781108009614",
+    "volume_titles": "A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece | A History of Greece"
   },
   {
     "set_isbn": "9781108011624",
@@ -4627,11 +4683,25 @@
     "volume_titles": "The Second Part of the Chronicle of Peru | Travels of Pedro de Cieza de León A.D. 1532–50"
   },
   {
+    "set_isbn": "9781108016797",
+    "set_isbn_title": "Ilios 2Vol set",
+    "volume_count": 2,
+    "associated_volumes": "9781108016803, 9781108016810",
+    "volume_titles": "Ilios | Ilios"
+  },
+  {
     "set_isbn": "9781108021715",
     "set_isbn_title": "The Naval History of Great Britain 6 Vols Set",
     "volume_count": 6,
     "associated_volumes": "9781108021654, 9781108021661, 9781108021678, 9781108021685, 9781108021692, 9781108021708",
     "volume_titles": "The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain"
+  },
+  {
+    "set_isbn": "9781108024242",
+    "set_isbn_title": "History of the War in the Peninsula and in the S 6 Vol Set",
+    "volume_count": 6,
+    "associated_volumes": "9781108024181, 9781108024198, 9781108024204, 9781108024211, 9781108024228, 9781108024235",
+    "volume_titles": "History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran"
   },
   {
     "set_isbn": "9781108029575",
@@ -4996,6 +5066,13 @@
     "volume_count": 2,
     "associated_volumes": "9781108490627, 9781108490634",
     "volume_titles": "New Spaces in Physics V2 | New Spaces in Mathematics V1"
+  },
+  {
+    "set_isbn": "9781108868693",
+    "set_isbn_title": "Corpus of Latin Texts on Papyrus 6-vol set",
+    "volume_count": 6,
+    "associated_volumes": "9781009332248, 9781009332286, 9781009350969, 9781009351041, 9781009351096, 9781009352512",
+    "volume_titles": "Corpus of Latin Texts on Papyrus | Corpus of Latin Texts on Papyrus | Corpus of Latin Texts on Papyrus | Corpus of Latin Texts on Papyrus | Corpus of Latin Texts on Papyrus | Corpus of Latin Texts on Papyrus"
   },
   {
     "set_isbn": "9781108868709",
