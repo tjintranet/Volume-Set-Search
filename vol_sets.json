@@ -1610,6 +1610,13 @@
     "volume_titles": "Boris Pasternak | Boris Pasternak"
   },
   {
+    "set_isbn": "9780521531801",
+    "set_isbn_title": "The Cambridge History of Seventeenth-Century Phi 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9780521537209, 9780521537216",
+    "volume_titles": "The Cambridge History of Seventeenth-Century Philosophy | The Cambridge History of Seventeenth-Century Philosophy"
+  },
+  {
     "set_isbn": "9780521558891",
     "set_isbn_title": "The Correspondence of Alfred Marshall Economist 3 Vols Set",
     "volume_count": 3,
@@ -4445,6 +4452,13 @@
     "volume_titles": "The Cambridge History of the Crusades | The Cambridge History of the Crusades | The Cambridge History of the Crusades"
   },
   {
+    "set_isbn": "9781107088474",
+    "set_isbn_title": "The Political Writings of Alexander Hamilton 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108422222, 9781108422239",
+    "volume_titles": "The Political Writings of Alexander Hamilton | The Political Writings of Alexander Hamilton"
+  },
+  {
     "set_isbn": "9781107096400",
     "set_isbn_title": "The Cambridge Handbook of Applied Perception 2 vols HB Set",
     "volume_count": 2,
@@ -4578,6 +4592,13 @@
     "volume_titles": "The Cambridge History of Capitalism | The Cambridge History of Capitalism"
   },
   {
+    "set_isbn": "9781107601215",
+    "set_isbn_title": "The Letters of King George IV 1812-1830 3 Vols Set",
+    "volume_count": 3,
+    "associated_volumes": "9781107601185, 9781107601192, 9781107601208",
+    "volume_titles": "Letters King George IV 1812-1830 v1 | Letters King George IV 1812-1830 v2 | Letters King George IV 1812-1830 v3"
+  },
+  {
     "set_isbn": "9781107602328",
     "set_isbn_title": "The Cambridge History of the Cold War 3 Vols Set",
     "volume_count": 3,
@@ -4590,6 +4611,13 @@
     "volume_count": 2,
     "associated_volumes": "9781107016569, 9781107016576",
     "volume_titles": "Stellar Evolution Physics | Stellar Evolution Physics"
+  },
+  {
+    "set_isbn": "9781107603059",
+    "set_isbn_title": "Anglo-Saxon Charters in the Vernacular 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9780521178327, 9781107402218, 9781107402225",
+    "volume_titles": "Anglo Saxon Charters | Anglo-Saxon Wills | Select Eng Hist Docs 9th 10th Cents"
   },
   {
     "set_isbn": "9781107610767",
@@ -4655,6 +4683,13 @@
     "volume_titles": "The Cambridge History of Libraries in Britain & Ireland | The Cambridge History of Libraries in Britain & Ireland | The Cambridge History of Libraries in Britain & Ireland"
   },
   {
+    "set_isbn": "9781107695009",
+    "set_isbn_title": "Heliophysics 3 vol set",
+    "volume_count": 3,
+    "associated_volumes": "9780521130202, 9781107403222, 9781107403994",
+    "volume_titles": "Heliophysics: Evolving Solar Activity & the Climates of Sp | Heliophysics: Plasma Physics of the Local Cosmos | Heliophysics: Space Storms & Radiation: Causes & Effects"
+  },
+  {
     "set_isbn": "9781108000291",
     "set_isbn_title": "Annals of Cambridge 5 Vols Set",
     "volume_count": 5,
@@ -4667,6 +4702,20 @@
     "volume_count": 2,
     "associated_volumes": "9781108003919, 9781108003926",
     "volume_titles": "Journal | Journal"
+  },
+  {
+    "set_isbn": "9781108006309",
+    "set_isbn_title": "Vom Roroima zum Orinoco 5 Vol Set",
+    "volume_count": 5,
+    "associated_volumes": "9781108006255, 9781108006262, 9781108006279, 9781108006286, 9781108006293",
+    "volume_titles": "Vom Roroima zum Orinoco | Vom Roroima zum Orinoco | Vom Roroima zum Orinoco | Vom Roroima zum Orinoco | Vom Roroima zum Orinoco"
+  },
+  {
+    "set_isbn": "9781108006965",
+    "set_isbn_title": "Epistulae Ortelianae 2 Vol set",
+    "volume_count": 2,
+    "associated_volumes": "9781108006941, 9781108006958",
+    "volume_titles": "Abrahami Ortelii et Virorum Eruditorum ad Eundem et ad Jac | Epistulae Ortelianae"
   },
   {
     "set_isbn": "9781108009782",
@@ -4683,11 +4732,116 @@
     "volume_titles": "The Second Part of the Chronicle of Peru | Travels of Pedro de Cieza de León A.D. 1532–50"
   },
   {
+    "set_isbn": "9781108012348",
+    "set_isbn_title": "The History of Rome 3 Vol set",
+    "volume_count": 3,
+    "associated_volumes": "9781108012317, 9781108012324, 9781108012331",
+    "volume_titles": "The History of Rome | The History of Rome | The History of Rome"
+  },
+  {
+    "set_isbn": "9781108014861",
+    "set_isbn_title": "A History of the Inquisition of the Middle Ages 3 Vols set",
+    "volume_count": 3,
+    "associated_volumes": "9781108014571, 9781108014847, 9781108014854",
+    "volume_titles": "A History of the Inquisition of the Middle Ages | A History of the Inquisition of the Middle Ages | A History of the Inquisition of the Middle Ages"
+  },
+  {
     "set_isbn": "9781108016797",
     "set_isbn_title": "Ilios 2Vol set",
     "volume_count": 2,
     "associated_volumes": "9781108016803, 9781108016810",
     "volume_titles": "Ilios | Ilios"
+  },
+  {
+    "set_isbn": "9781108017350",
+    "set_isbn_title": "Ancient Marbles in Great Britain 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108017336, 9781108017343",
+    "volume_titles": "Ancient Marbles in Great Britain | Ancient Marbles in Great Britain"
+  },
+  {
+    "set_isbn": "9781108017527",
+    "set_isbn_title": "Primitive Culture 2 Vols set",
+    "volume_count": 2,
+    "associated_volumes": "9781108017503, 9781108017510",
+    "volume_titles": "Primitive Culture | Primitive Culture"
+  },
+  {
+    "set_isbn": "9781108017701",
+    "set_isbn_title": "The Paston Letters A.D. 1422–1509 6 Vols et",
+    "volume_count": 6,
+    "associated_volumes": "9781108017640, 9781108017657, 9781108017664, 9781108017671, 9781108017688, 9781108017695",
+    "volume_titles": "The Paston Letters A.D. 1422–1509 | The Paston Letters A.D. 1422–1509 | The Paston Letters A.D. 1422–1509 | The Paston Letters A.D. 1422–1509 | The Paston Letters A.D. 1422–1509 | The Paston Letters A.D. 1422–1509"
+  },
+  {
+    "set_isbn": "9781108017879",
+    "set_isbn_title": "Life Letters and Journals of Sir Charles Lyell B 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108017848, 9781108017862",
+    "volume_titles": "Life Letters & Journals of Sir Charles Lyell Bart | Life Letters & Journals of Sir Charles Lyell Bart"
+  },
+  {
+    "set_isbn": "9781108018173",
+    "set_isbn_title": "The Tomb of Tut-Ankh-Amen 3 Vols Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108018142, 9781108018159, 9781108018166",
+    "volume_titles": "The Tomb of Tut-Ankh-Amen | The Tomb of Tut-Ankh-Amen | The Tomb of Tut-Ankh-Amen"
+  },
+  {
+    "set_isbn": "9781108018920",
+    "set_isbn_title": "Strictures on the Modern System of Female Educat 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108018906, 9781108018913",
+    "volume_titles": "Strictures on the Modern System of Female Education | Strictures on the Modern System of Female Education"
+  },
+  {
+    "set_isbn": "9781108019422",
+    "set_isbn_title": "Cartulaire de l'Abbaye de Saint-Père de Chartre 2 Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108019408, 9781108019415",
+    "volume_titles": "Cartulaire de l'Abbaye de Saint-Père de Chartres | Cartulaire de l'Abbaye de Saint-Père de Chartres"
+  },
+  {
+    "set_isbn": "9781108019514",
+    "set_isbn_title": "Cartulaire de l'Abbaye de Saint-Victor de Marsei 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108019477, 9781108019507",
+    "volume_titles": "Cartulaire de l'Abbaye de Saint-Victor de Marseille | Cartulaire de l'Abbaye de Saint-Victor de Marseille"
+  },
+  {
+    "set_isbn": "9781108019996",
+    "set_isbn_title": "Cartulaire de l'Abbaye de Saint-Aubin d'Angers 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108019965, 9781108019972, 9781108019989",
+    "volume_titles": "Cartulaire de l'Abbaye de Saint-Aubin d'Angers | Cartulaire de l'Abbaye de Saint-Aubin d'Angers | Cartulaire de l'Abbaye de Saint-Aubin d'Angers"
+  },
+  {
+    "set_isbn": "9781108020022",
+    "set_isbn_title": "The History of the Rise Progress and Accomplishm 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108020008, 9781108020015",
+    "volume_titles": "The History of the Rise Progress & Accomplishment of the A | The History of the Rise Progress & Accomplishment of the A"
+  },
+  {
+    "set_isbn": "9781108020091",
+    "set_isbn_title": "George Eliot's Life as Related in her Letters an 3 Vol set",
+    "volume_count": 3,
+    "associated_volumes": "9781108020060, 9781108020077, 9781108020084",
+    "volume_titles": "George Eliot's Life as Related in her Letters & Journals | George Eliot's Life as Related in her Letters & Journals | George Eliot's Life as Related in her Letters & Journals"
+  },
+  {
+    "set_isbn": "9781108020527",
+    "set_isbn_title": "The Life of Charlotte Brontë 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108020503, 9781108020510",
+    "volume_titles": "The Life of Charlotte Brontë | The Life of Charlotte Brontë"
+  },
+  {
+    "set_isbn": "9781108021197",
+    "set_isbn_title": "Life and Letters of Berlioz 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108021173, 9781108021180",
+    "volume_titles": "Life & Letters of Berlioz | Life & Letters of Berlioz"
   },
   {
     "set_isbn": "9781108021715",
@@ -4697,6 +4851,13 @@
     "volume_titles": "The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain | The Naval History of Great Britain"
   },
   {
+    "set_isbn": "9781108022156",
+    "set_isbn_title": "A History of England 6 Vol Set",
+    "volume_count": 6,
+    "associated_volumes": "9781108022095, 9781108022101, 9781108022118, 9781108022125, 9781108022132, 9781108022149",
+    "volume_titles": "A History of England | A History of England | A History of England | A History of England | A History of England | A History of England"
+  },
+  {
     "set_isbn": "9781108024242",
     "set_isbn_title": "History of the War in the Peninsula and in the S 6 Vol Set",
     "volume_count": 6,
@@ -4704,11 +4865,46 @@
     "volume_titles": "History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran | History of the War in the Peninsula & in the South of Fran"
   },
   {
+    "set_isbn": "9781108025102",
+    "set_isbn_title": "The Life of William Wilberforce 5 Vol Set",
+    "volume_count": 5,
+    "associated_volumes": "9781108025058, 9781108025065, 9781108025072, 9781108025089, 9781108025096",
+    "volume_titles": "The Life of William Wilberforce | The Life of William Wilberforce | The Life of William Wilberforce | The Life of William Wilberforce | The Life of William Wilberforce"
+  },
+  {
+    "set_isbn": "9781108029155",
+    "set_isbn_title": "Spiritualism 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108029131, 9781108029148",
+    "volume_titles": "Spiritualism | Spiritualism"
+  },
+  {
     "set_isbn": "9781108029575",
     "set_isbn_title": "The Commentary of Origen on S. John's Gospel 2vols PB Set",
     "volume_count": 2,
     "associated_volumes": "9781108029551, 9781108029568",
     "volume_titles": "The Commentary of Origen on S. John's Gospel | The Commentary of Origen on S. John's Gospel"
+  },
+  {
+    "set_isbn": "9781108032186",
+    "set_isbn_title": "Electromagnetic Theory 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108032155, 9781108032162, 9781108032179",
+    "volume_titles": "Electromagnetic Theory | Electromagnetic Theory | Electromagnetic Theory"
+  },
+  {
+    "set_isbn": "9781108032599",
+    "set_isbn_title": "Oeuvres de Desargues 2Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108032575, 9781108032582",
+    "volume_titles": "Oeuvres de Desargues | Oeuvres de Desargues"
+  },
+  {
+    "set_isbn": "9781108034838",
+    "set_isbn_title": "The Salon of Madame Necker 2 Vols Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108034814, 9781108034821",
+    "volume_titles": "The Salon of Madame Necker | The Salon of Madame Necker"
   },
   {
     "set_isbn": "9781108036207",
@@ -4725,11 +4921,88 @@
     "volume_titles": "The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon | The Works of Francis Bacon"
   },
   {
+    "set_isbn": "9781108040907",
+    "set_isbn_title": "A System of Logic Ratiocinative and Inductive 2 Vol set",
+    "volume_count": 2,
+    "associated_volumes": "9781108040884, 9781108040891",
+    "volume_titles": "A System of Logic Ratiocinative & Inductive | A System of Logic Ratiocinative & Inductive"
+  },
+  {
+    "set_isbn": "9781108050425",
+    "set_isbn_title": "G. Lejeune Dirichlet's Werke 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108050401, 9781108050418",
+    "volume_titles": "G. Lejeune Dirichlet's Werke | G. Lejeune Dirichlet's Werke"
+  },
+  {
+    "set_isbn": "9781108051583",
+    "set_isbn_title": "The Historians of the Church of York and its Arc 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108051552, 9781108051569, 9781108051576",
+    "volume_titles": "The Historians of the Church of York & its Archbishops | The Historians of the Church of York & its Archbishops | The Historians of the Church of York & its Archbishops"
+  },
+  {
+    "set_isbn": "9781108051842",
+    "set_isbn_title": "My Autobiography and Reminiscences 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108051811, 9781108051828, 9781108051835",
+    "volume_titles": "My Autobiography & Reminiscences | My Autobiography & Reminiscences | My Autobiography & Reminiscences"
+  },
+  {
     "set_isbn": "9781108060301",
     "set_isbn_title": "A System of Moral Philosophy 2 Vols Set",
     "volume_count": 2,
     "associated_volumes": "9781108060288, 9781108060295",
     "volume_titles": "A System of Moral Philosophy | A System of Moral Philosophy"
+  },
+  {
+    "set_isbn": "9781108060707",
+    "set_isbn_title": "The Laws of Plato 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108060684, 9781108060691",
+    "volume_titles": "The Laws of Plato | The Laws of Plato"
+  },
+  {
+    "set_isbn": "9781108062862",
+    "set_isbn_title": "Lectures on the Science of Language 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108063043, 9781108063050",
+    "volume_titles": "Lectures on the Science of Language | Lectures on the Science of Language"
+  },
+  {
+    "set_isbn": "9781108062879",
+    "set_isbn_title": "A History of Greek Mathematics 2 Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108063067, 9781108063074",
+    "volume_titles": "A History of Greek Mathematics | A History of Greek Mathematics"
+  },
+  {
+    "set_isbn": "9781108064767",
+    "set_isbn_title": "The Life of Ludwig van Beethoven 3Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108064736, 9781108064743, 9781108064750",
+    "volume_titles": "The Life of Ludwig van Beethoven | The Life of Ludwig van Beethoven | The Life of Ludwig van Beethoven"
+  },
+  {
+    "set_isbn": "9781108073257",
+    "set_isbn_title": "The Secret Doctrine 3Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108073226, 9781108073233, 9781108073240",
+    "volume_titles": "The Secret Doctrine | The Secret Doctrine | The Secret Doctrine"
+  },
+  {
+    "set_isbn": "9781108074407",
+    "set_isbn_title": "Samuel F.B. Morse 2Vol Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108074384, 9781108074391",
+    "volume_titles": "Samuel F.B. Morse | Samuel F.B. Morse"
+  },
+  {
+    "set_isbn": "9781108077231",
+    "set_isbn_title": "Reliques of Ancient English Poetry 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108077248, 9781108077255, 9781108077262",
+    "volume_titles": "Reliques of Ancient English Poetry | Reliques of Ancient English Poetry | Reliques of Ancient English Poetry"
   },
   {
     "set_isbn": "9781108078184",
@@ -4758,6 +5031,13 @@
     "volume_count": 4,
     "associated_volumes": "9781108078870, 9781108078887, 9781108078894, 9781108078917",
     "volume_titles": "Treasures of Art in Great Britain | Treasures of Art in Great Britain | Treasures of Art in Great Britain | Treasures of Art in Great Britain"
+  },
+  {
+    "set_isbn": "9781108080255",
+    "set_isbn_title": "Travels in Upper and Lower Egypt 3 Vol Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108080200, 9781108080217, 9781108080224",
+    "volume_titles": "Travels in Upper & Lower Egypt | Travels in Upper & Lower Egypt | Travels in Upper & Lower Egypt"
   },
   {
     "set_isbn": "9781108081832",
@@ -4954,6 +5234,13 @@
     "volume_count": 3,
     "associated_volumes": "9781108472708, 9781108472715, 9781108472722",
     "volume_titles": "The Cambridge History of the Gothic | The Cambridge History of the Gothic | The Cambridge History of the Gothic"
+  },
+  {
+    "set_isbn": "9781108668200",
+    "set_isbn_title": "Explorations in Latin Literature 2 Vol set",
+    "volume_count": 2,
+    "associated_volumes": "9781108481854, 9781108481861",
+    "volume_titles": "Explorations in Latin Literature | Explorations in Latin Literature"
   },
   {
     "set_isbn": "9781108677448",
