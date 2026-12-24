@@ -2205,6 +2205,20 @@
     "volume_titles": "The New Documents in Mycenaean Greek | The New Documents in Mycenaean Greek"
   },
   {
+    "set_isbn": "9781009312714",
+    "set_isbn_title": "The Cambridge Handbook of Sleep Theories and 2 vols Hb Set",
+    "volume_count": 2,
+    "associated_volumes": "9781009733267, 9781009733366",
+    "volume_titles": "The Cambridge Handbook of Sleep Theories & Models | The Cambridge Handbook of Sleep Theories & Models"
+  },
+  {
+    "set_isbn": "9781009312721",
+    "set_isbn_title": "The Cambridge Handbook of Sleep Theories and 2 vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781009733298, 9781009733342",
+    "volume_titles": "The Cambridge Handbook of Sleep Theories & Models | The Cambridge Handbook of Sleep Theories & Models"
+  },
+  {
     "set_isbn": "9781009326452",
     "set_isbn_title": "A Commentary on Ovid's Metamorphoses 3 Vols Set",
     "volume_count": 3,
@@ -4354,6 +4368,13 @@
     "volume_titles": "The Novels of Justinian | The Novels of Justinian"
   },
   {
+    "set_isbn": "9781107011588",
+    "set_isbn_title": "The International Criminal Court and Compl 2 volume HB set",
+    "volume_count": 2,
+    "associated_volumes": "9780521763875, 9781107011571",
+    "volume_titles": "The International Criminal Court & Complementarity | The International Criminal Court & Complementarity"
+  },
+  {
     "set_isbn": "9781107013346",
     "set_isbn_title": "The Cambridge History of Religions in America 3vol HB Set",
     "volume_count": 3,
@@ -4499,6 +4520,13 @@
     "volume_count": 2,
     "associated_volumes": "9781107112957, 9781107112971",
     "volume_titles": "The Cambridge History of the Mongol Empire | The Cambridge History of the Mongol Empire"
+  },
+  {
+    "set_isbn": "9781107121553",
+    "set_isbn_title": "The Cambridge Handbook of Social Problems 2vols Hb Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108426169, 9781108426176",
+    "volume_titles": "The Cambridge Handbook of Social Problems | The Cambridge Handbook of Social Problems"
   },
   {
     "set_isbn": "9781107123229",
@@ -4718,6 +4746,27 @@
     "volume_titles": "Annals of Cambridge | Annals of Cambridge | Annals of Cambridge | Annals of Cambridge | Annals of Cambridge"
   },
   {
+    "set_isbn": "9781108000932",
+    "set_isbn_title": "A View of the Evidences of Christianity 2 vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108000949, 9781108000956",
+    "volume_titles": "A View of the Evidences of Christianity | A View of the Evidences of Christianity"
+  },
+  {
+    "set_isbn": "9781108003421",
+    "set_isbn_title": "The Life and Letters of Charles Darwin 3vols PB Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108003445, 9781108003452, 9781108003476",
+    "volume_titles": "The Life & Letters of Charles Darwin | The Life & Letters of Charles Darwin | The Life & Letters of Charles Darwin"
+  },
+  {
+    "set_isbn": "9781108003742",
+    "set_isbn_title": "Domestic Manners of the Americans 2 vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108003667, 9781108003957",
+    "volume_titles": "Domestic Manners of the Americans | Domestic Manners of the Americans"
+  },
+  {
     "set_isbn": "9781108004015",
     "set_isbn_title": "Journal 2 Vols Set",
     "volume_count": 2,
@@ -4893,6 +4942,27 @@
     "volume_titles": "The Life of William Wilberforce | The Life of William Wilberforce | The Life of William Wilberforce | The Life of William Wilberforce | The Life of William Wilberforce"
   },
   {
+    "set_isbn": "9781108025928",
+    "set_isbn_title": "Official Letters to the Honorable American Co 2vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108025904, 9781108025911",
+    "volume_titles": "Official Letters to the Honorable American Congress | Official Letters to the Honorable American Congress"
+  },
+  {
+    "set_isbn": "9781108027014",
+    "set_isbn_title": "Papers on Iron and Steel Practical and Experimental 2 Part",
+    "volume_count": 2,
+    "associated_volumes": "9781108026994, 9781108027007",
+    "volume_titles": "Papers on Iron & Steel Practical & Experimental | Papers on Iron & Steel Practical & Experimental"
+  },
+  {
+    "set_isbn": "9781108027090",
+    "set_isbn_title": "A History of Classical Scholarship 3vols PB Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108027069, 9781108027076, 9781108027083",
+    "volume_titles": "A History of Classical Scholarship | A History of Classical Scholarship | A History of Classical Scholarship"
+  },
+  {
     "set_isbn": "9781108029155",
     "set_isbn_title": "Spiritualism 2 Vol Set",
     "volume_count": 2,
@@ -4921,6 +4991,13 @@
     "volume_titles": "Oeuvres de Desargues | Oeuvres de Desargues"
   },
   {
+    "set_isbn": "9781108034326",
+    "set_isbn_title": "The Works of Walter Pater 9 vols PB Set",
+    "volume_count": 9,
+    "associated_volumes": "9781108034234, 9781108034241, 9781108034258, 9781108034265, 9781108034272, 9781108034289, 9781108034296, 9781108034302, 9781108034319",
+    "volume_titles": "The Works of Walter Pater | The Works of Walter Pater | The Works of Walter Pater | The Works of Walter Pater | The Works of Walter Pater | The Works of Walter Pater | The Works of Walter Pater | The Works of Walter Pater | Essays from The Guardian"
+  },
+  {
     "set_isbn": "9781108034838",
     "set_isbn_title": "The Salon of Madame Necker 2 Vols Set",
     "volume_count": 2,
@@ -4933,6 +5010,13 @@
     "volume_count": 2,
     "associated_volumes": "9781108036184, 9781108036191",
     "volume_titles": "The Saxons in England Vol 1 | The Saxons in England Vol 2"
+  },
+  {
+    "set_isbn": "9781108040297",
+    "set_isbn_title": "The Principles of Logic 2vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108040273, 9781108040280",
+    "volume_titles": "The Principles of Logic | The Principles of Logic"
   },
   {
     "set_isbn": "9781108040785",
@@ -4949,11 +5033,46 @@
     "volume_titles": "A System of Logic Ratiocinative & Inductive | A System of Logic Ratiocinative & Inductive"
   },
   {
+    "set_isbn": "9781108045100",
+    "set_isbn_title": "Cartularium Saxonicum 3vols PB Set",
+    "volume_count": 3,
+    "associated_volumes": "9781108045070, 9781108045087, 9781108045094",
+    "volume_titles": "Cartularium Saxonicum | Cartularium Saxonicum | Cartularium Saxonicum"
+  },
+  {
+    "set_isbn": "9781108046213",
+    "set_isbn_title": "A History of India under the Two First Sovere 2vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108046190, 9781108046206",
+    "volume_titles": "A History of India under the Two First Sovereigns of the H | A History of India under the Two First Sovereigns of the H"
+  },
+  {
     "set_isbn": "9781108050425",
     "set_isbn_title": "G. Lejeune Dirichlet's Werke 2 Vol Set",
     "volume_count": 2,
     "associated_volumes": "9781108050401, 9781108050418",
     "volume_titles": "G. Lejeune Dirichlet's Werke | G. Lejeune Dirichlet's Werke"
+  },
+  {
+    "set_isbn": "9781108051019",
+    "set_isbn_title": "Griechische Geschichte 4 vols Set with 8 parts",
+    "volume_count": 8,
+    "associated_volumes": "9781108050920, 9781108050937, 9781108050944, 9781108050951, 9781108050968, 9781108050975, 9781108050982, 9781108050999",
+    "volume_titles": "Griechische Geschichte | Griechische Geschichte | Griechische Geschichte | Griechische Geschichte | Griechische Geschichte | Griechische Geschichte | Griechische Geschichte | Griechische Geschichte"
+  },
+  {
+    "set_isbn": "9781108051057",
+    "set_isbn_title": "Grammatik der Oskisch-Umbrischen Dialekte 2vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108051033, 9781108051040",
+    "volume_titles": "Grammatik der Oskisch-Umbrischen Dialekte | Grammatik der Oskisch-Umbrischen Dialekte"
+  },
+  {
+    "set_isbn": "9781108051149",
+    "set_isbn_title": "The Historical Collections of Walter of Cove 2 vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108051125, 9781108051132",
+    "volume_titles": "The Historical Collections of Walter of Coventry | The Historical Collections of Walter of Coventry"
   },
   {
     "set_isbn": "9781108051583",
@@ -4968,6 +5087,20 @@
     "volume_count": 3,
     "associated_volumes": "9781108051811, 9781108051828, 9781108051835",
     "volume_titles": "My Autobiography & Reminiscences | My Autobiography & Reminiscences | My Autobiography & Reminiscences"
+  },
+  {
+    "set_isbn": "9781108060004",
+    "set_isbn_title": "A Classical and Topographical Tour through Gr 2vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108059985, 9781108059992",
+    "volume_titles": "A Classical & Topographical Tour through Greece | A Classical & Topographical Tour through Greece"
+  },
+  {
+    "set_isbn": "9781108060035",
+    "set_isbn_title": "Four Years at the Court of Henry VIII 2 vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781108060011, 9781108060028",
+    "volume_titles": "Four Years at the Court of Henry VIII | Four Years at the Court of Henry VIII"
   },
   {
     "set_isbn": "9781108060301",
@@ -6473,6 +6606,13 @@
     "volume_count": 3,
     "associated_volumes": "9781316504437, 9781316504994, 9781316601433",
     "volume_titles": "The Cambridge History of the First World War | The Cambridge History of the First World War | The Cambridge History of the First World War"
+  },
+  {
+    "set_isbn": "9781316609088",
+    "set_isbn_title": "The Stationers' Company and the Printers of L 2vols PB Set",
+    "volume_count": 2,
+    "associated_volumes": "9781316607930, 9781316609071",
+    "volume_titles": "The Stationers' Company & the Printers of London 1501–1557 | The Stationers' Company & the Printers of London 1501–1557"
   },
   {
     "set_isbn": "9781316616512",
